@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Larchwater Lodge, a timber lodge on an alpine lake</title>
+<meta name="description" content="Concept site for a fictional timber lodge on an alpine lake.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316211c'/%3E%3Cpath d='M16 5l7 11h-4l5 7H8l5-7H9z' fill='%23e0a25c'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#16211c">
+<link rel="preload" href="fonts/goudy.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body class="loading">
+<div class="loader" role="status" aria-live="polite">
+  <p class="loader-name">Larchwater Lodge</p>
+  <div class="loader-water"><i></i></div>
+  <p class="loader-note">Crossing the lake</p>
+</div>
+
+<header>
+  <p class="brand">Larchwater Lodge</p>
+  <div class="top">
+    <a href="#enquiry">Ask about a stay</a>
+    <p class="concept">Concept site, not a real hotel</p>
+  </div>
+</header>
+
+<main>
+  <section class="walk" aria-label="A walk from the lake to your room">
+    <div class="stage" aria-hidden="true">
+      <canvas></canvas>
+      <div class="shade"></div>
+    </div>
+    <div class="words">
+      <picture class="still">
+        <source media="(max-width: 700px)" data-srcset="assets/still-m.webp">
+        <img data-src="assets/still.webp" alt="A timber lodge with a wide wooden deck, standing at the edge of a green mountain lake below fir forest and grey cliffs">
+      </picture>
+      <div class="word" data-from="-1" data-to=".6">
+        <h1>Larchwater Lodge</h1>
+        <p>A timber lodge on a quiet alpine lake.</p>
+        <p class="hint">Scroll to come in</p>
+      </div>
+      <div class="word" data-from="1.3" data-to="2.5">
+        <h2>The road stops at the lake.</h2>
+        <p>The last kilometre is by boat. Leave the car keys with us and look up.</p>
+      </div>
+      <div class="word" data-from="3.1" data-to="4.2">
+        <h2>You can smell the woodsmoke from here.</h2>
+        <p>Twelve rooms, one long table, and a fire we keep lit from October to May.</p>
+      </div>
+      <picture class="still tall">
+        <img loading="lazy" data-src="assets/still-door.webp?v=2" alt="The front door: old orange larch boards with a small window and an iron ring, set in a wall of dark logs">
+      </picture>
+      <div class="word" data-from="5.25" data-to="6.5">
+        <h2>The door is older than the road.</h2>
+        <p>Larch boards, an iron ring, and no key card.</p>
+      </div>
+      <picture class="still">
+        <img loading="lazy" data-src="assets/still-lounge.webp?v=2" alt="The lounge: timber walls, deep sofas, an iron chandelier with candles and a tall white fireplace">
+      </picture>
+      <div class="word" data-from="8.1" data-to="9.8">
+        <h2>Boots off. The chair by the fire is yours.</h2>
+        <p>Soup is at seven, at the long table. Until then nobody needs you for anything.</p>
+      </div>
+      <picture class="still">
+        <img loading="lazy" data-src="assets/still-room.webp?v=2" alt="A pine bedroom with checked blankets and a window that looks out on the green lake">
+      </picture>
+      <div class="word" data-from="11.2" data-to="12.75">
+        <h2>Your window looks back at the water.</h2>
+        <p>Wool blankets, a good book, and no television in any room.</p>
+      </div>
+    </div>
+    <div class="track"></div>
+
+    <section class="enquiry" id="enquiry" aria-labelledby="ask">
+      <div class="sheet">
+        <h2 id="ask">Ask about a stay</h2>
+        <form action="#enquiry">
+          <p class="wide">Send us your dates and we write back the same day.</p>
+          <label class="wide">Your name <input name="name" autocomplete="name" required></label>
+          <label class="wide">Email <input name="email" type="email" autocomplete="email" required></label>
+          <label>Arriving <input name="arrive" type="date" required></label>
+          <label>Nights <input name="nights" type="number" min="1" max="30" value="3" inputmode="numeric" required></label>
+          <label class="wide">Anything we should know <textarea name="note" rows="3"></textarea></label>
+          <button class="wide" disabled>Send the enquiry</button>
+          <p class="wide small">This is a concept site, so the form sends and stores nothing.</p>
+        </form>
+        <div class="sent" tabindex="-1" role="status" hidden>
+          <p>Thank you. On a real site this enquiry would now be in the lodge's inbox.</p>
+          <p class="small">Larchwater Lodge is a concept, so nothing was sent or stored.</p>
+        </div>
+      </div>
+      <p class="credits">Larchwater Lodge is a fictional place. Photographs from Pexels, fir branches and cedar from Poly Haven.</p>
+    </section>
+  </section>
+</main>
+<noscript><style>.loader{display:none}body.loading{overflow:auto;height:auto}.stage,.track,.still,form{display:none}.word{position:static;opacity:1;visibility:visible;transform:none;padding:1.5rem}</style><img src="assets/still.webp" alt="A timber lodge at the edge of a green mountain lake" style="width:100%"></noscript>
+</body>
+</html>
